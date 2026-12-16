@@ -85,6 +85,7 @@ To open the project in the editor, add the repository folder in Unity Hub and op
 ```
 Assets/
 ├── Animations/          Lever animation and controller
+├── Build/WebGL/         Build WebGL
 ├── Prefabs/             Reel slot prefab
 ├── Scenes/              Main scene
 ├── ScriptableSymbols/   Symbol and paytable assets
