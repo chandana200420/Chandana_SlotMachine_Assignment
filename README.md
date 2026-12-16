@@ -43,7 +43,7 @@ The build is in `Build/WebGL`. Serve it over HTTP, as opening `index.html` direc
    cd Build/WebGL
    python -m http.server 8000
    ```
-3. Open `http://localhost:8000` in a browser.
+3. Open `https://chandana-r.itch.io/slot-machine?secret=uJDeGp6pDEwTv1JbmDRcG12DM` in a browser.
 
 To open the project in the editor, add the repository folder in Unity Hub and open `Assets/Scenes/Main.unity`.
 
